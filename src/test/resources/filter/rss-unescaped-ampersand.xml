@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+    <title>Test Feed - Unescaped Ampersand</title>
+    <link>http://example.com/</link>
+    <description>Tom & Jerry & Friends</description>
+    <item>
+        <title>Item with & in title</title>
+        <link>http://example.com/item1?a=1&b=2</link>
+        <description>Description with & and more text</description>
+    </item>
+    <item>
+        <title>Another &amp; valid entity</title>
+        <link>http://example.com/item2</link>
+        <description>Mixed &amp; and & content</description>
+    </item>
+</channel>
+</rss>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+    <title>Test Feed - Unclosed Entities</title>
+    <link>http://example.com/</link>
+    <description>Entity without semicolon: &amp and more text</description>
+    <item>
+        <title>Item with &lt unclosed entity</title>
+        <link>http://example.com/item1</link>
+        <description>Numeric entity &#65 without semicolon</description>
+    </item>
+    <item>
+        <title>Valid &amp; entity mixed</title>
+        <link>http://example.com/item2</link>
+        <description>&gt and &lt; mixed</description>
+    </item>
+</channel>
+</rss>

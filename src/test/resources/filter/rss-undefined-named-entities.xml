@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+    <title>Test Feed - Undefined Named Entities</title>
+    <link>http://example.com/</link>
+    <description>HTML entities: &nbsp; &copy; &reg; &trade;</description>
+    <item>
+        <title>Item with &euro; and &pound;</title>
+        <link>http://example.com/item1</link>
+        <description>More entities: &mdash; &ndash; &hellip;</description>
+    </item>
+    <item>
+        <title>Accented characters: &auml; &ouml; &uuml;</title>
+        <link>http://example.com/item2</link>
+        <description>&ldquo;Smart quotes&rdquo; and &lsquo;apostrophes&rsquo;</description>
+    </item>
+</channel>
+</rss>

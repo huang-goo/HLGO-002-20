@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+    <title>Test Feed - Double Encoded Entities</title>
+    <link>http://example.com/</link>
+    <description>Double encoded: &amp;amp; and &amp;lt;</description>
+    <item>
+        <title>Item with &amp;amp; and &amp;quot;</title>
+        <link>http://example.com/item1</link>
+        <description>More: &amp;amp;nbsp; and &amp;#65;</description>
+    </item>
+    <item>
+        <title>Valid &amp; entity mixed</title>
+        <link>http://example.com/item2</link>
+        <description>Single: &amp; Double: &amp;amp;</description>
+    </item>
+</channel>
+</rss>

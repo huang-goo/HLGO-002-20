@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+    <title>Test Feed - Invalid Numeric Entities</title>
+    <link>http://example.com/</link>
+    <description>Valid: &#65; Invalid: &#0; and &#55296;</description>
+    <item>
+        <title>Item with &#x0; and &#xD800;</title>
+        <link>http://example.com/item1</link>
+        <description>Valid hex: &#x41; Invalid hex: &#xFFFF;</description>
+    </item>
+    <item>
+        <title>Mixed entities &#65; and &#x42;</title>
+        <link>http://example.com/item2</link>
+        <description>Out of range: &#999999999;</description>
+    </item>
+</channel>
+</rss>
